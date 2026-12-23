@@ -1,3 +1,14 @@
+body {
+  background-color: #eef2f6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; /* Card ne left-right center karse */
+  align-items: center;     /* Card ne upar-niche center karse */
+  margin: 0;
+}
+
+
+
 .app-card{
     height: auto;
     max-width: 420px;
@@ -7,6 +18,9 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 h1 {
   font-size: 24px;
