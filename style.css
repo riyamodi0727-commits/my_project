@@ -1,0 +1,64 @@
+.app-card{
+    height: auto;
+    max-width: 420px;
+    width:100%;
+    background-color: white;
+    color:#1f2937;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1 {
+  font-size: 24px;
+  color: #111827;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+
+#expense-form{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    width: 100%;
+}
+#title,#amount{
+    padding:10px 12px;
+    border:1px solid #d1d5db;
+    border-radius: 6px;
+}
+#title:focus,#amount:focus{
+    border-color: #2563eb;
+    outline: none;
+}
+button{
+    padding:10px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor:pointer;
+}
+button:hover{
+    background-color: #1d4ed8;
+}
+
+
+
+h3{
+    width: 100%;
+    background-color: #eff6ff;
+    color: #1e40af;
+    text-align: center;
+    padding: 12px;
+    border-radius: center;
+    margin-top: 20px;
+}
+#list{
+    list-style:none;
+    padding: 0;
+    width: 100%;
+    margin-top: 15px;
+}
