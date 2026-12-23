@@ -3,11 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Project</title>
+    <title>My Expense Tracker</title>
 </head>
 <body>
-    <h1>Hello GitHub!</h1>
-    <p>Aa maro pehlo git ane github project che.</p>
+    <h1>My expense Tracker</h1>
+
+    <!--kharcho add karva mate form-->
+    <form id="expense-form">
+        <input type="text" id="title" placeholder="kya kharcho karyo?" required>
+        <input type="number" id="amount" placeholder="ketla rupiya?" required>
+    </form>
     
+    <!-- Total ane List-->
+    <h3>Total: ₹<span id="total">0</span></h3>
+    <ul id="list"></ul>
+
 </body>
 </html>
